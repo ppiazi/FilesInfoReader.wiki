@@ -5,7 +5,7 @@ Python 3.4 버전 설치
 python -m pip install --upgrade pip
 pip install PySide --only-binary :all:
 pip install -r requirements.txt
-
+pip install pyinstaller
 순서대로 명령어 실행
 
 -----------------------------------------------------------
